@@ -1,0 +1,163 @@
+/* SSP Brown Theme Colors */
+:root {
+    --primary-bg: #4B3621;
+    --secondary-bg: #754D26;
+    --primary-light: #8B6332;
+    --primary-dark: #3A2A1A;
+    --accent: #A67C52;
+    --text-light: #F5F5DC;
+    --text-dark: #2C1810;
+    --success: #22C55E;
+    --error: #EF4444;
+    --warning: #F59E0B;
+    --info: #3B82F6;
+}
+
+/* Global Theme Updates */
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary-bg) 0%, var(--secondary-bg) 100%) !important;
+    border-color: var(--primary-bg) !important;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-bg) 100%) !important;
+    box-shadow: 0 15px 35px rgba(75, 54, 33, 0.4) !important;
+}
+
+.form-input:focus {
+    border-color: var(--secondary-bg) !important;
+    box-shadow: 0 0 0 4px rgba(117, 77, 38, 0.1) !important;
+}
+
+.select2-container--default.select2-container--focus .select2-selection--single {
+    border-color: var(--secondary-bg) !important;
+    box-shadow: 0 0 0 4px rgba(117, 77, 38, 0.1) !important;
+}
+
+.select2-dropdown {
+    border-color: var(--secondary-bg) !important;
+}
+
+.select2-container--default .select2-results__option--highlighted[aria-selected] {
+    background-color: var(--secondary-bg) !important;
+}
+
+.step.active .step-circle {
+    background: linear-gradient(135deg, var(--primary-bg) 0%, var(--secondary-bg) 100%) !important;
+}
+
+.step.completed .step-circle {
+    background: linear-gradient(135deg, var(--secondary-bg) 0%, var(--accent) 100%) !important;
+}
+
+.step.active .step-label {
+    color: var(--primary-bg) !important;
+}
+
+.checkbox-input {
+    accent-color: var(--secondary-bg) !important;
+}
+
+.checkbox-label a {
+    color: var(--primary-bg) !important;
+}
+
+.checkbox-label a:hover {
+    color: var(--secondary-bg) !important;
+    border-bottom-color: var(--secondary-bg) !important;
+}
+
+.password-toggle:hover {
+    color: var(--secondary-bg) !important;
+}
+
+.input-icon {
+    color: var(--accent) !important;
+}
+
+.form-input:focus+.input-icon {
+    color: var(--secondary-bg) !important;
+}
+
+/* Header Backgrounds */
+.login-header,
+.reset-password-header,
+.new-password-header,
+.forgot-password-header {
+    background: linear-gradient(135deg, var(--primary-bg) 0%, var(--secondary-bg) 100%) !important;
+}
+
+/* Container Backgrounds */
+.login-container,
+.registration-container,
+.reset-password-container,
+.new-password-container,
+.forgot-password-container {
+    background: linear-gradient(135deg, #F5F1EB 0%, #EDE7DD 100%) !important;
+}
+
+/* Footer Backgrounds */
+.login-footer,
+.reset-password-footer,
+.new-password-footer,
+.forgot-password-footer {
+    background: linear-gradient(135deg, #F8F6F2 0%, #F0EDE7 100%) !important;
+}
+
+/* Success Messages */
+.success-message {
+    background: linear-gradient(135deg, var(--success), #16A34A) !important;
+}
+
+/* Links */
+.login-footer a,
+.reset-password-footer a,
+.new-password-footer a,
+.forgot-password-footer a {
+    color: var(--primary-bg) !important;
+}
+
+.login-footer a:hover,
+.reset-password-footer a:hover,
+.new-password-footer a:hover,
+.forgot-password-footer a:hover {
+    color: var(--secondary-bg) !important;
+    border-bottom-color: var(--secondary-bg) !important;
+}
+
+/* Dropdown Loading */
+.dropdown-loading {
+    background: linear-gradient(135deg, #F5F1EB 0%, #EDE7DD 100%) !important;
+    border-color: var(--secondary-bg) !important;
+}
+
+.dropdown-loading::after {
+    border-color: var(--secondary-bg) !important;
+    border-top-color: transparent !important;
+}
+
+/* Button Secondary */
+.btn-secondary {
+    background: linear-gradient(135deg, var(--accent) 0%, var(--secondary-bg) 100%) !important;
+}
+
+.btn-secondary:hover {
+    background: linear-gradient(135deg, var(--secondary-bg) 0%, var(--primary-bg) 100%) !important;
+    box-shadow: 0 10px 25px rgba(117, 77, 38, 0.3) !important;
+}
+
+/* Info Messages */
+.info-message {
+    background: linear-gradient(135deg, #FEF7ED, #FED7AA) !important;
+    color: var(--primary-dark) !important;
+    border-color: var(--accent) !important;
+}
+
+#scroll-top {
+    background: var(--primary-bg) !important;
+    border: none;
+}
+
+#scroll-top:hover {
+    transform: translateY(-2px);
+}
