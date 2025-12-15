@@ -34,6 +34,7 @@
                                 <th>S.N</th>
                                 <th>Name</th>
                                 <th>Email</th>
+                                <th>Service</th>
                                 <th>Mobile</th>
                                 <th>Status</th>
                                 <th>Date</th>
@@ -46,6 +47,7 @@
                                 <td><span class="badge badge-primary">{{ $loop->iteration + ($contacts->currentPage() - 1) * $contacts->perPage() }}</span></td>
                                 <td>{{ $contact->name }}</td>
                                 <td>{{ $contact->email }}</td>
+                                <td>{{ $contact->service ?? 'N/A' }}</td>
                                 <td>{{ $contact->mobile }}</td>
                                 <td>
                                     <span class="badge badge-{{ $contact->is_read ? 'success' : 'warning' }}">
@@ -71,7 +73,7 @@
                             </tr>
                             @empty
                             <tr>
-                                <td colspan="7" class="text-center py-5">
+                                <td colspan="8" class="text-center py-5">
                                     <div class="empty-state">
                                         <i class="fas fa-envelope fa-3x text-muted mb-3"></i>
                                         <h5 class="text-muted">No contact messages found</h5>

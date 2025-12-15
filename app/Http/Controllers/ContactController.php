@@ -33,22 +33,26 @@ class ContactController extends Controller
     {
         $validated = $request->validate([
             'name' => 'required|string|max:255',
+            'service' => 'required|string|max:255',
             'email' => 'required|email|max:255',
-            'mobile' => 'nullable|string|max:20',
+            'whatsapp' => 'required|string|max:20',
             'message' => 'required|string|max:1000',
         ]);
 
-        $contact = Contact::create($validated);
+        $contact = Contact::create([
+            'name' => $validated['name'],
+            'email' => $validated['email'],
+            'service' => $validated['service'],
+            'mobile' => $validated['whatsapp'],
+            'message' => $validated['message'],
+        ]);
 
-        // Send email notification to admin
-        try {
-            Mail::to(config('mail.contact_email', env('ADMIN_EMAIL')))
-                ->send(new ContactFormSubmitted($contact));
-        } catch (\Exception $e) {
-            \Log::error('Failed to send contact notification email: ' . $e->getMessage());
-        }
+        // Email system disabled for faster response
 
-        return redirect()->back()->with('success', 'Thank you for your message! We will get back to you soon.');
+        return response()->json([
+            'success' => true,
+            'message' => 'Thank you for your message! We will get back to you soon.'
+        ]);
     }
 
     public function markAsRead(Contact $contact)

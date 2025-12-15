@@ -19,9 +19,7 @@
 
     <nav class="px-4">
         <ul class="space-y-2 text-lg font-medium">
-            <li class="sidebar-item rounded-md transition-all duration-180 ease-in hover:bg-peacock hover:text-white">
-                <a href="{{ route('home') }}" class="block p-3 hover:pl-4">Home</a>
-            </li>
+            
             <li class="sidebar-item rounded-md transition-all duration-180 ease-in hover:bg-peacock hover:text-white">
                 <a href="{{ route('about') }}" class="block p-3 hover:pl-4">About</a>
             </li>

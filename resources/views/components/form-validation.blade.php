@@ -2,15 +2,25 @@
 // Form Validation Functions
 function showError(fieldId, message) {
     const errorElement = document.getElementById(fieldId + "Error");
-    errorElement.textContent = message;
-    errorElement.classList.remove("hidden");
-    document.getElementById(fieldId).classList.add("border-red-500");
+    if (errorElement) {
+        errorElement.textContent = message;
+        errorElement.classList.remove("hidden");
+    }
+    const field = document.getElementById(fieldId);
+    if (field) {
+        field.classList.add("border-red-500");
+    }
 }
 
 function hideError(fieldId) {
     const errorElement = document.getElementById(fieldId + "Error");
-    errorElement.classList.add("hidden");
-    document.getElementById(fieldId).classList.remove("border-red-500");
+    if (errorElement) {
+        errorElement.classList.add("hidden");
+    }
+    const field = document.getElementById(fieldId);
+    if (field) {
+        field.classList.remove("border-red-500");
+    }
 }
 
 function validateName(name) {

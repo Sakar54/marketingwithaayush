@@ -20,8 +20,8 @@
             </ul>
         </nav>
         <div class="copyright">
-            {{ date('Y') }}, made with <i class="fa fa-heart heart text-danger"></i> by
-            <a href="#">Rabin Pradhan</a>
+            {{ date('Y') }}, made with 
+            <a href="#">sakar khatiwada</a>
         </div>
         <div>
             Distributed by

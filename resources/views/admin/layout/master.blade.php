@@ -5,8 +5,8 @@
     <meta charset="utf-8" />
     <title>{{ config('app.name') }} - @yield('title', 'Dashboard')</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta content="Completely developed by Rabin Pradhan" name="description" />
-    <meta content="Rabin Pradhan" name="author" />
+    <meta content="Completely developed by sakar khatiwada" name="description" />
+    <meta content="sakar khatiwada" name="author" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <link rel="shortcut icon" href="assets/images/favicon.ico">
@@ -17,11 +17,11 @@
 </head>
 
 <body>
-     <div id="preloader">
+    <div id="preloader">
         <div class="preloader-content">
             <div class="spinner">
-            <div class="double-bounce1"></div>
-            <div class="double-bounce2"></div>
+                <div class="double-bounce1"></div>
+                <div class="double-bounce2"></div>
             </div>
         </div>
     </div>
@@ -47,7 +47,7 @@
 @stack('scripts')
 <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 <script>
-    $(document).ready(function() {
+    $(document).ready(function () {
         @if(session('success'))
             Swal.fire({
                 icon: 'success',
@@ -96,32 +96,32 @@
             });
         @endif
 
-        @if($errors->any())
-            let errorMessages = '';
-            @foreach($errors->all() as $error)
-                errorMessages += '• {{ $error }}\n';
-            @endforeach
-            
-            Swal.fire({
-                icon: 'error',
-                title: 'Validation Error!',
-                text: errorMessages,
-                confirmButtonText: 'OK',
-                confirmButtonColor: '#d33'
-            });
-        @endif
+            @if($errors->any())
+                let errorMessages = '';
+                @foreach($errors->all() as $error)
+                    errorMessages += '• {{ $error }}\n';
+                @endforeach
+
+                Swal.fire({
+                    icon: 'error',
+                    title: 'Validation Error!',
+                    text: errorMessages,
+                    confirmButtonText: 'OK',
+                    confirmButtonColor: '#d33'
+                });
+            @endif
 
         // Global delete button handler
-        $(document).on('click', '.delete-btn', function(e) {
+        $(document).on('click', '.delete-btn', function (e) {
             e.preventDefault();
             const url = $(this).data('url');
             const name = $(this).data('name');
-            
+
             if (!url) {
                 console.error('No URL found for delete button');
                 return;
             }
-            
+
             Swal.fire({
                 title: 'Are you sure?',
                 text: `You want to delete this ${name}? This action cannot be undone!`,

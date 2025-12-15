@@ -15,10 +15,10 @@
 
         <div
             class="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 mt-8 md:mt-10 w-full justify-center md:justify-start">
-            <button
-                class="bg-white text-black px-6 sm:px-8 md:px-11 py-3 sm:py-4 md:py-5 text-sm sm:text-base rounded-tr-3xl rounded-bl-3xl rounded-br-3xl font-semibold transform transition-all duration-300 hover:-translate-y-1 hover:scale-105 active:-translate-y-1 active:scale-105 w-full sm:w-auto">
+            <a href="https://www.marketingwithaayush.com/about"
+                class="bg-white text-black px-6 sm:px-8 md:px-11 py-3 sm:py-4 md:py-5 text-sm sm:text-base rounded-tr-3xl rounded-bl-3xl rounded-br-3xl font-semibold transform transition-all duration-300 hover:-translate-y-1 hover:scale-105 active:-translate-y-1 active:scale-105 w-full sm:w-auto inline-block text-center">
                 About me
-            </button>
+            </a>
 
             <button id="seeWorksBtn"
                 class="border-2 border-white text-white px-6 sm:px-8 md:px-11 py-3 sm:py-4 md:py-5 text-sm sm:text-base rounded-tr-3xl rounded-bl-3xl rounded-br-3xl font-semibold transform transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:bg-yellow-400 hover:border-yellow-400 hover:text-black active:-translate-y-1 active:scale-105 active:bg-yellow-400 active:border-yellow-400 active:text-black w-full sm:w-auto">
@@ -28,7 +28,7 @@
     </div>
 
     <div id="heroRight" class="w-full md:w-1/2 flex justify-center mt-8 md:mt-0">
-        <img src="{{ asset('assets/images/heroImage.webp') }}" alt="Hero"
+        <img src="{{ asset('assets/images/heroImage.png') }}" alt="aayush nepal"
             class="w-3/4 sm:w-2/3 md:w-4/5 max-w-[300px] sm:max-w-[400px] md:max-w-[500px] rounded-2xl transition-transform duration-500 hover:scale-110" />
     </div>
 </section>

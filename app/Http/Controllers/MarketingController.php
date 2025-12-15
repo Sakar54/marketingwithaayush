@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Models\Blog;
 use App\Models\Service;
 use App\Models\CaseStudy;
+use App\Services\RouteEncryption;
 use Illuminate\Http\Request;
 
 class MarketingController extends Controller
@@ -64,5 +65,34 @@ class MarketingController extends Controller
     public function about()
     {
         return view('frontend.about');
+    }
+
+    public function blogByEncryptedId($encryptedId)
+    {
+        $blog = Blog::findByEncryptedId($encryptedId);
+        if (!$blog || !$blog->is_published) {
+            abort(404);
+        }
+        $relatedBlogs = Blog::where('is_published', true)->where('id', '!=', $blog->id)->latest()->take(3)->get();
+        return view('frontend.blogs.show', compact('blog', 'relatedBlogs'));
+    }
+
+    public function serviceByEncryptedId($encryptedId)
+    {
+        $service = Service::findByEncryptedId($encryptedId);
+        if (!$service || !$service->is_active) {
+            abort(404);
+        }
+        return view('frontend.services.show', compact('service'));
+    }
+
+    public function caseStudyByEncryptedId($encryptedId)
+    {
+        $caseStudy = CaseStudy::findByEncryptedId($encryptedId);
+        if (!$caseStudy) {
+            abort(404);
+        }
+        $relatedCaseStudies = CaseStudy::where('id', '!=', $caseStudy->id)->latest()->take(3)->get();
+        return view('frontend.case-studies.show', compact('caseStudy', 'relatedCaseStudies'));
     }
 }

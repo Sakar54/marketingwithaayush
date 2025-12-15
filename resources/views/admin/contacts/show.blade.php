@@ -27,6 +27,9 @@
                     <a href="mailto:{{ $contact->email }}">{{ $contact->email }}</a>
                 </div>
                 <div class="mb-3">
+                    <strong>Service Required:</strong> {{ $contact->service ?? 'Not specified' }}
+                </div>
+                <div class="mb-3">
                     <strong>Mobile:</strong> 
                     <a href="tel:{{ $contact->mobile }}">{{ $contact->mobile }}</a>
                 </div>

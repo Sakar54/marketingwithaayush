@@ -24,7 +24,7 @@
 
         <!-- LEFT: Image (second on mobile) -->
         <div class="w-full md:w-1/2 order-2 md:order-1">
-            <img src="{{ asset('assets/images/image2.webp') }}" alt="Who we are" class="w-full max-w-[300px] sm:max-w-[400px] md:max-w-[500px] mx-auto rounded-2xl transition-transform duration-500 hover:scale-110" />
+            <img src="{{ asset('assets/images/image2.png') }}" alt="Who we are" class="w-full max-w-[300px] sm:max-w-[400px] md:max-w-[500px] mx-auto rounded-2xl transition-transform duration-500 hover:scale-110" />
         </div>
     </div>
 </section>

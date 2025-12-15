@@ -42,7 +42,6 @@ class CaseStudyController extends Controller
         ]);
 
         $data = $request->all();
-        $data['slug'] = Str::slug($request->title);
         $data['is_featured'] = $request->has('is_featured');
         
         if ($request->technologies) {
@@ -83,7 +82,6 @@ class CaseStudyController extends Controller
         ]);
 
         $data = $request->all();
-        $data['slug'] = Str::slug($request->title);
         $data['is_featured'] = $request->has('is_featured');
         
         if ($request->technologies) {

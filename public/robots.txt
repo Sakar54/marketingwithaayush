@@ -1,2 +1,24 @@
 User-agent: *
-Disallow:
+Allow: /
+
+# Sitemap
+Sitemap: https://www.marketingwithaayush.com/sitemap.xml
+
+# Disallow admin areas
+Disallow: /admin/
+Disallow: /login
+Disallow: /dashboard
+
+# Allow important pages
+Allow: /
+Allow: /about
+Allow: /services
+Allow: /portfolio
+Allow: /blogs
+Allow: /contact
+Allow: /blog/*
+Allow: /service/*
+Allow: /case-study/*
+
+# Crawl delay
+Crawl-delay: 1

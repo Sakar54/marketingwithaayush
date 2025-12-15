@@ -5,9 +5,7 @@
 @section('content')
 <section class="w-full py-8 md:py-12 px-4 sm:px-6 md:px-12 lg:px-16 bg-white">
     <div class="flex items-center justify-between mb-8 md:mb-12">
-        <a href="{{ route('home') }}" class="w-12 h-12 bg-peacock text-white rounded-full flex items-center justify-center hover:bg-orange-500 transition-all duration-300 group shadow-lg hover:shadow-xl hover:scale-110 active:scale-95">
-            <i class="fa-solid fa-arrow-left transform transition-transform duration-300 group-hover:-translate-x-1"></i>
-        </a>
+     
 
         <div class="flex-1 text-center">
             <h1 class="text-2xl md:text-4xl font-bold leading-tight text-peacock mb-4">

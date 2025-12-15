@@ -36,7 +36,6 @@ class BlogController extends Controller
         ]);
 
         $data = $request->all();
-        $data['slug'] = Str::slug($request->title);
         $data['is_published'] = $request->has('is_published');
 
         if ($request->hasFile('image')) {
@@ -68,7 +67,6 @@ class BlogController extends Controller
         ]);
 
         $data = $request->all();
-        $data['slug'] = Str::slug($request->title);
         $data['is_published'] = $request->has('is_published');
 
         if ($request->hasFile('image')) {

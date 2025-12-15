@@ -38,7 +38,6 @@ class ServiceController extends Controller
         ]);
 
         $data = $request->all();
-        $data['slug'] = Str::slug($request->title);
         $data['is_active'] = $request->has('is_active');
 
         if ($request->hasFile('image')) {
@@ -72,7 +71,6 @@ class ServiceController extends Controller
         ]);
 
         $data = $request->all();
-        $data['slug'] = Str::slug($request->title);
         $data['is_active'] = $request->has('is_active');
 
         if ($request->hasFile('image')) {
